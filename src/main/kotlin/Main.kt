@@ -13,4 +13,10 @@ fun main() {
         // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
         println("i = $i")
     }
+
+    var name1: String = "John" // String
+    val birthyear: Int = 1975 // Int
+
+    println(name1)
+    println(birthyear)
 }
